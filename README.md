@@ -1,73 +1,53 @@
-BILAL-ZONE
+# BILAL-ZONE
 
-A modern, dark-themed, responsive full-stack e-commerce web application built for quality electronics, accessories, and everyday clothing.
+<p align="center">
+  <strong>Modern Dark-Themed Full-Stack E-Commerce Platform</strong><br/>
+  Electronics • Accessories • Everyday Apparel
+</p>
 
-Live Website: https://www.bilalzone.com
+<p align="center">
+  <a href="https://www.bilalzone.com">Live Demo</a> •
+  <a href="#features">Features</a> •
+  <a href="#tech-stack">Tech Stack</a> •
+  <a href="#getting-started">Getting Started</a>
+</p>
 
-Project Summary
+---
 
-Bilal-Zone is built to deliver a fast, mobile-first storefront experience with smooth category navigation, stock-aware product filtering, wishlist support, and account registration. Under the hood, it pairs a React/Tailwind frontend with a Node.js & Express.js backend and MongoDB, supported by Firebase services, Cloudflare DNS, Vercel hosting, and Google Search Console / Analytics tracking.
+## Overview
 
-What Is Included (Tech Stack)
+**Bilal-Zone** is a responsive, dark-themed e-commerce web application built for fast mobile-first shopping. It combines a React & Tailwind CSS storefront with a Node.js, Express.js, and **MongoDB** backend, supported by Firebase authentication, Cloudflare DNS, Vercel deployment, and Google Search Console / Analytics tracking.
 
-Frontend: React, Vite, Tailwind CSS, React Router, JavaScript (ES6+)
+## Key Features
 
-Backend: Node.js, Express.js (REST APIs)
+- **Hero Banner Slider:** Full-width promotional carousel with slide indicators.
+- **Featured Categories:** Horizontally scrollable category bar with hover states and query filtering (`/products?category=...`).
+- **Dynamic Filtering:** Filter items by category and stock status (`In Stock` / `Out of Stock`).
+- **Core Storefront Routes:** Storefront (`/products`), saved items (`/wishlist`), and registration (`/register`).
+- **SEO & Tracking:** Favicon configuration, sitemap/URL indexing checks, and Google Analytics / Tag Manager integration.
 
-Database: MongoDB (products, users, and orders)
+## Tech Stack
 
-Auth & Edge: Firebase, Cloudflare DNS
+| Layer | Technologies |
+| :--- | :--- |
+| **Frontend** | React, Vite, Tailwind CSS, React Router, JavaScript (ES6+) |
+| **Backend** | Node.js, Express.js (REST APIs) |
+| **Database** | MongoDB (products, users, orders) |
+| **Auth & Edge** | Firebase, Cloudflare DNS |
+| **Hosting & SEO** | Vercel, Google Search Console, Google Analytics (`gtag.js`) |
 
-SEO & Analytics: Google Search Console, Google Analytics (gtag.js) / Tag Manager
+> **Scope Note:** This project uses **MongoDB** as its database layer (not PostgreSQL/NeonDB) and keeps external form builders out of the core codebase.
 
-Deployment: Vercel / configured hosting environment
+## Project Routes
 
-What Is Not Included
+- `/` — Landing page & featured showcase
+- `/products` — Full catalog & category/stock filtering
+- `/wishlist` — Saved items
+- `/register` — User registration flow
 
-NeonDB / PostgreSQL: Not used in this repository's database layer.
+## Getting Started
 
-External 3D / Embedded Form Builders: Excluded from the core project dependencies.
-
-Key Features & Routes
-
-Hero Banner Slider: Full-width promotional carousel with navigation indicators.
-
-Featured Categories: Horizontally scrollable category strip with hover effects and query filtering (/products?category=...).
-
-Dynamic Product Filtering: Filter products by category and availability (In Stock / Out of Stock).
-
-Storefront Routes: Home (/), Products (/products), Wishlist (/wishlist), and Registration (/register).
-
-SEO & Indexing: Custom favicon setup, HTTPS routing, sitemap/URL inspection, and analytics tags.
-
-Step-by-Step Local Setup
-
-Clone the repository
-
-git clone https://github.com/your-username/bilal-zone.git
-cd bilal-zone
-
-
-Install dependencies
-
-npm install
-
-
-Configure environment variables
-Create .env file(s) for your MongoDB URI, API base URL, and Firebase configuration.
-
-Run the development server
-
-npm run dev
-
-
-Build for production
-
-npm run build
-
-
-Contact & Location
-
-Website: www.bilalzone.com
-
-Location: Sreemangal, Sylhet, Bangladesh
+1. **Clone the repository**
+   ```bash
+   git clone [https://github.com/humainislam11/bilal-zone.git](https://github.com/humainislam11/bilal-zone.git)
+   cd bilal-zone
