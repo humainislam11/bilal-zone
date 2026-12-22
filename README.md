@@ -1,16 +1,73 @@
-# React + Vite
+BILAL-ZONE
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A modern, dark-themed, responsive full-stack e-commerce web application built for quality electronics, accessories, and everyday clothing.
 
-Currently, two official plugins are available:
+Live Website: https://www.bilalzone.com
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+Project Summary
 
-## React Compiler
+Bilal-Zone is built to deliver a fast, mobile-first storefront experience with smooth category navigation, stock-aware product filtering, wishlist support, and account registration. Under the hood, it pairs a React/Tailwind frontend with a Node.js & Express.js backend and MongoDB, supported by Firebase services, Cloudflare DNS, Vercel hosting, and Google Search Console / Analytics tracking.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+What Is Included (Tech Stack)
 
-## Expanding the ESLint configuration
+Frontend: React, Vite, Tailwind CSS, React Router, JavaScript (ES6+)
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+Backend: Node.js, Express.js (REST APIs)
+
+Database: MongoDB (products, users, and orders)
+
+Auth & Edge: Firebase, Cloudflare DNS
+
+SEO & Analytics: Google Search Console, Google Analytics (gtag.js) / Tag Manager
+
+Deployment: Vercel / configured hosting environment
+
+What Is Not Included
+
+NeonDB / PostgreSQL: Not used in this repository's database layer.
+
+External 3D / Embedded Form Builders: Excluded from the core project dependencies.
+
+Key Features & Routes
+
+Hero Banner Slider: Full-width promotional carousel with navigation indicators.
+
+Featured Categories: Horizontally scrollable category strip with hover effects and query filtering (/products?category=...).
+
+Dynamic Product Filtering: Filter products by category and availability (In Stock / Out of Stock).
+
+Storefront Routes: Home (/), Products (/products), Wishlist (/wishlist), and Registration (/register).
+
+SEO & Indexing: Custom favicon setup, HTTPS routing, sitemap/URL inspection, and analytics tags.
+
+Step-by-Step Local Setup
+
+Clone the repository
+
+git clone https://github.com/your-username/bilal-zone.git
+cd bilal-zone
+
+
+Install dependencies
+
+npm install
+
+
+Configure environment variables
+Create .env file(s) for your MongoDB URI, API base URL, and Firebase configuration.
+
+Run the development server
+
+npm run dev
+
+
+Build for production
+
+npm run build
+
+
+Contact & Location
+
+Website: www.bilalzone.com
+
+Location: Sreemangal, Sylhet, Bangladesh
